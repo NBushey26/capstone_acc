@@ -18,7 +18,7 @@ Open the notebook in Google Colab, then Runtime > Restart session and run all. I
 `teams`, `team_crosswalk`, `ratings`, `games`, `team_games`, `player_games`
 
 ## API
-Live address: https://marluc.pythonanywhere.com (interactive docs at `/docs`)
+Live address: https://nbush.pythonanywhere.com
 
 - `/teams`
 - `/teams/{team}`
