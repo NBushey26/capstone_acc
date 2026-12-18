@@ -1,1 +1,35 @@
-# capstone_acc
+# ACC Reality Check
+
+**Team:** Marlise Lucas, Nate Bushey
+
+## Sources
+| Source | URL | Dates pulled |
+|---|---|---|
+| Torvik ratings | https://barttorvik.com/2027_team_results.csv | FILL IN |
+| ESPN scoreboard | https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard | FILL IN |
+| ESPN summary | https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary | FILL IN |
+
+## How to run
+The Torvik site blocks downloads from code, so the CSV was saved by hand. Dated copies are `raw/torvik_YYYY-MM-DD.csv`.
+
+Open the notebook in Google Colab, then Runtime > Restart session and run all. It saves raw files to `raw/` and builds `acc.db`.
+
+## Database tables
+`teams`, `team_crosswalk`, `ratings`, `games`, `team_games`, `player_games`
+
+## API
+Live address: https://marluc.pythonanywhere.com (interactive docs at `/docs`)
+
+- `/teams`
+- `/teams/{team}`
+- `/games?date=YYYY-MM-DD`
+- `/matchup?a=...&b=...`
+- `/leaders?stat=points|rebounds|assists|steals|blocks`
+
+## Reflection
+At the end of the notebook (Section 7).
+
+## Presentation
+Video: FILL IN
+
+Slides: FILL IN (if used)
