@@ -32,4 +32,4 @@ At the end of the notebook (Section 7).
 ## Presentation
 Video: FILL IN
 
-Slides: FILL IN (if used)
+Slides: (https://1drv.ms/p/c/94062340b0ad9c4b/IQBeqB9PHtubTbL0UjGoYnilAdIQkIse1bPOQJFm65O_dO4)
