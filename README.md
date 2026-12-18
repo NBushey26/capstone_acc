@@ -30,6 +30,6 @@ Live address: https://marluc.pythonanywhere.com (interactive docs at `/docs`)
 At the end of the notebook (Section 7).
 
 ## Presentation
-Video: FILL IN
+Video: https://drive.google.com/file/d/1Iv9GRq7_jmtyLW7aSoWXetU3YYdjaZdi/view?usp=sharing
 
 Slides: (https://1drv.ms/p/c/94062340b0ad9c4b/IQBeqB9PHtubTbL0UjGoYnilAdIQkIse1bPOQJFm65O_dO4)
