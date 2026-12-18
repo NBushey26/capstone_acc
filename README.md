@@ -5,9 +5,9 @@
 ## Sources
 | Source | URL | Dates pulled |
 |---|---|---|
-| Torvik ratings | https://barttorvik.com/2027_team_results.csv | FILL IN |
-| ESPN scoreboard | https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard | FILL IN |
-| ESPN summary | https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary | FILL IN |
+| Torvik ratings | https://barttorvik.com/2027_team_results.csv | 12/01/26, 12/17/26 |
+| ESPN scoreboard | https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard | 12/17/26 |
+| ESPN summary | https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary | 12/17/26 |
 
 ## How to run
 The Torvik site blocks downloads from code, so the CSV was saved by hand. Dated copies are `raw/torvik_2026-12-17.csv`.
