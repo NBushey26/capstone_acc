@@ -10,7 +10,7 @@
 | ESPN summary | https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary | FILL IN |
 
 ## How to run
-The Torvik site blocks downloads from code, so the CSV was saved by hand. Dated copies are `raw/torvik_YYYY-MM-DD.csv`.
+The Torvik site blocks downloads from code, so the CSV was saved by hand. Dated copies are `raw/torvik_2026-12-17.csv`.
 
 Open the notebook in Google Colab, then Runtime > Restart session and run all. It saves raw files to `raw/` and builds `acc.db`.
 
